@@ -12,13 +12,21 @@ Auto Logon is easy enough to use. Fill in the dialog, and hit Enable. The next t
 The banner at the top of the dialog highlights the status of auto logon.
 
 Either it is on, 
+
 ![image](https://user-images.githubusercontent.com/1483954/181160142-000f965c-6d7c-440a-b1b0-25922a541f45.png)
 
 or it is off.
+
 ![image](https://user-images.githubusercontent.com/1483954/181159943-2d0d8a3e-8fab-417c-b0f8-feb043645ebb.png)
 
 
-
-
 # Enable Auto Logon
+
+![image](https://user-images.githubusercontent.com/1483954/181160332-b3c09c23-5dd8-42ab-a21e-e841546492f8.png)
+
+Fill in the User Name, Domain (leave as default) and password,  hit "Enter".
+A prompt will be displayed to ask for administrator permission. Hit "Yes" to make the changes.
+
+Now the dialog will display auto logon is enabled.
+
 
