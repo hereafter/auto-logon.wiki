@@ -9,9 +9,15 @@ Auto Logon is easy enough to use. Fill in the dialog, and hit Enable. The next t
 
 # Auto Logon Status
 
-![image](https://user-images.githubusercontent.com/1483954/181159584-7de2b4af-02a5-4bb9-a6dd-d732be7cdfe0.png)
+The banner at the top of the dialog highlights the status of auto logon.
 
-The banner at the top of the dialog shows the status of auto logon.
+Either it is on, 
+![image](https://user-images.githubusercontent.com/1483954/181160142-000f965c-6d7c-440a-b1b0-25922a541f45.png)
+
+or it is off.
+![image](https://user-images.githubusercontent.com/1483954/181159943-2d0d8a3e-8fab-417c-b0f8-feb043645ebb.png)
+
+
 
 
 # Enable Auto Logon
