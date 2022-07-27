@@ -35,3 +35,9 @@ A prompt will be displayed to ask for administrator permission. Hit "Yes" to mak
 Now the dialog will display auto logon is enabled.
 
 
+# Disable Auto Logon
+
+To turn off auto-logon, hit "Disable". Also, if the shift key is held down before the system performs an autologon, the autologon will be disabled for that logon.
+
+
+
