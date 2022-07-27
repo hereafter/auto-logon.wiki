@@ -24,8 +24,13 @@ or it is off.
 
 ![image](https://user-images.githubusercontent.com/1483954/181160332-b3c09c23-5dd8-42ab-a21e-e841546492f8.png)
 
-Fill in the User Name, Domain (leave as default) and password,  hit "Enter".
+Fill in the User Name, Domain (leave as default) and password,  
+The "Default" button fetches current user name or domain name if you need a hint.
+
+hit "Enable".
 A prompt will be displayed to ask for administrator permission. Hit "Yes" to make the changes.
+
+
 
 Now the dialog will display auto logon is enabled.
 
